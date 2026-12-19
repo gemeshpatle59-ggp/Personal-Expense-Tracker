@@ -16,8 +16,7 @@ class Expance:
             json.dump(self.expenses,file,indent=4)
 
                 
-    def
- add_expance(self,amount,category,description):
+    def add_expance(self,amount,category,description):
         if self.expenses:
             new_id =  max(expense["id"] for expense in self.expenses) + 1
         else:
